@@ -194,7 +194,7 @@
                   <NumericUpDown Value="{Binding EditorFontSize, Mode=TwoWay}"
                                  Increment="1"
                                  Minimum="1"
-                                 Watermark="Font size"
+                                 PlaceholderText="Font size"
                                  MinWidth="{StaticResource SettingsMinWidth}"/>
                 </StackPanel>
               </console:OnPlatform.Default>

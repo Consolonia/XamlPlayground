@@ -70,7 +70,7 @@
     
     <console:ModernTheme />
     
-    <StyleInclude Source="avares://Consolonia.AvaloniaEdit/Theme.axaml" />
+    <console:AvaloniaEditTheme />
     <StyleInclude Source="avares://XamlPlayground/Controls/AdaptiveControl.axaml" />
   </Application.Styles>
 </Application>

@@ -2,8 +2,8 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:console="https://github.com/jinek/consolonia"
         xmlns:c="clr-namespace:XamlPlayground.Controls"
-        xmlns:i="clr-namespace:Avalonia.Xaml.Interactivity;assembly=Avalonia.Xaml.Interactivity"
-        xmlns:ir="clr-namespace:Avalonia.Xaml.Interactions.Responsive;assembly=Avalonia.Xaml.Interactions.Responsive">
+        xmlns:i="clr-namespace:Avalonia.Xaml.Interactivity;assembly=Xaml.Behaviors.Interactivity"
+        xmlns:ir="clr-namespace:Avalonia.Xaml.Interactions.Responsive;assembly=Xaml.Behaviors.Interactions.Responsive">
   <Design.PreviewWith>
     <c:AdaptiveControl Width="{StaticResource PreviewWidth}" Height="{StaticResource PreviewHeight}">
       <c:AdaptiveControl.Header>

@@ -24,9 +24,9 @@
 
 
   <ItemGroup>
-    <PackageReference Include="Consolonia" Version="11.3.7-beta.2027" />
-    <PackageReference Include="Consolonia.Fonts" Version="11.3.7-beta.2027" />
-    <PackageReference Include="Consolonia.AvaloniaEdit" Version="11.3.7-beta.2027" />
+    <PackageReference Include="Consolonia" Version="$(ConsoloniaVersion)" />
+    <PackageReference Include="Consolonia.Fonts" Version="$(ConsoloniaVersion)" />
+    <PackageReference Include="Consolonia.AvaloniaEdit" Version="$(ConsoloniaAvaloniaEditVersion)" />
   </ItemGroup>
 
   <ItemGroup>
